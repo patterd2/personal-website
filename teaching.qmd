@@ -1,5 +1,6 @@
 ---
 title: Teaching
+body-classes: teaching-page
 ---
 
 Teaching is one of the most enjoyable parts of my job, and I am committed to teaching to the highest standard possible; my [teaching statement](assets/teaching-statement.pdf) outlines my teaching philosophy in more detail. Below are some materials related to courses I have taught and developed. Typos and corrections in any course materials are always welcome!
@@ -8,7 +9,9 @@ Teaching is one of the most enjoyable parts of my job, and I am committed to tea
 
 :::: {layout="[50, 50]" layout-valign="top"}
 ::: {}
-**Computational Mathematics II (MATH2731)** — *Winter 2025, 2026*
+### Computational Mathematics II (MATH2731)
+
+*Winter 2025, 2026*
 
 A hands-on introduction to numerical analysis and scientific computing, covering algorithms for root-finding, interpolation, numerical integration, and the numerical solution of ordinary and partial differential equations.
 
@@ -25,7 +28,9 @@ This course is assessed by weekly computational lab reports and e-assessments (5
 
 :::: {layout="[50, 50]" layout-valign="top"}
 ::: {}
-**Advanced Mathematical Biology IV (MATH4411)** — *Winter 2023, 2024, 2025*
+### Advanced Mathematical Biology IV (MATH4411)
+
+*Winter 2023, 2024, 2025*
 
 An advanced course in the mathematical modelling of biological systems. Michaelmas term covers stochastic models, including simulating and analysing discrete-state Markov processes, reaction-diffusion processes, and stochastic differential equations.
 
@@ -44,13 +49,17 @@ Epiphany term covers continuum-mechanical models of biological media, including 
 
 ## Brandeis University
 
-**Differential Equations** — *Summer 2020*
+### Differential Equations
+
+*Summer 2020*
 
 An introduction to ordinary differential equations from a dynamical systems perspective, covering qualitative methods, phase plane analysis, and applications.
 
 <small>Text: Blanchard, P., Devaney, R. L., & Hall, G. R. (2012). *Differential Equations* (4th ed.). Brooks/Cole.</small>
 
-**Probability** — *Fall 2019*
+### Probability
+
+*Fall 2019*
 
 A rigorous introduction to probability theory, covering sample spaces, random variables, distributions, expectation, limit theorems, and applications.
 
@@ -58,7 +67,9 @@ A rigorous introduction to probability theory, covering sample spaces, random va
 
 <small>Text: Ross, S. M. (2012). *A First Course in Probability*. Pearson.</small>
 
-**Multivariable Calculus** — *Spring 2019*
+### Multivariable Calculus
+
+*Spring 2019*
 
 An introduction to calculus in several variables, covering partial differentiation, multiple integration, vector fields, and the theorems of Green, Stokes, and Gauss.
 
@@ -68,7 +79,9 @@ An introduction to calculus in several variables, covering partial differentiati
 
 ## Dublin City University
 
-**Simulation for Finance (MS455)** — *2017*
+### Simulation for Finance (MS455)
+
+*2017*
 
 An introduction to probabilistic simulation methods and their applications in quantitative finance, covering Monte Carlo methods, stochastic processes, and the pricing of financial derivatives.
 

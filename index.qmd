@@ -1,37 +1,45 @@
 ---
-title: ""
-about:
-  template: trestles
-  image: assets/profile.jpg
-  image-width: 18em
-  links:
-    - icon: envelope
-      text: Email
-      href: mailto:denis.d.patterson@durham.ac.uk
-    - icon: file-earmark-text
-      text: CV
-      href: https://patterd2.github.io/personal-website/assets/cv.pdf
-    - icon: mortarboard
-      text: Google Scholar
-      href: https://scholar.google.com/citations?user=MySHM30AAAAJ&hl=en
-    - text: ORCID
-      href: https://orcid.org/0000-0002-4509-7294
-    - icon: building
-      text: Durham Profile
-      href: https://www.durham.ac.uk/staff/denis-d-patterson/
+title: Denis Patterson
+pagetitle: Denis Patterson
+title-block-banner: false
+page-layout: full
+body-classes: profile-page
+anchor-sections: false
 ---
 
-## Denis Patterson
+::: {.profile-portrait}
+<img src="assets/profile-680.jpg" srcset="assets/profile-192.jpg 192w, assets/profile-680.jpg 680w" sizes="(max-width: 700px) 86px, (max-width: 1080px) 28vw, 320px" width="680" height="636" alt="Denis Patterson">
+:::
 
+::: {.profile-role}
 I am an Assistant Professor in the [Department of Mathematical Sciences](https://www.durham.ac.uk/departments/academic/mathematical-sciences/) at [Durham University](https://www.durham.ac.uk/).
+:::
 
-My research spans **nonlinear dynamics**, **stochastic analysis**, and **mathematical modelling**, with applications to ecology, developmental biology, and epidemiology. I am particularly interested in spatial models of vegetation dynamics, alternative stable states and regime shifts in ecological systems. 
+::: {.profile-research}
+My research spans **nonlinear dynamics**, **stochastic analysis**, and **mathematical modelling**, with applications to ecology, developmental biology, and epidemiology. I am particularly interested in spatial models of vegetation dynamics, alternative stable states and regime shifts in ecological systems.
+:::
 
+::: {.profile-links}
+[<i class="bi bi-envelope" aria-hidden="true"></i> Email](mailto:denis.d.patterson@durham.ac.uk){.contact-link}
+[<i class="bi bi-file-earmark-text" aria-hidden="true"></i> CV](assets/cv.pdf){.cv-link}
+[Google Scholar](https://scholar.google.com/citations?user=MySHM30AAAAJ&hl=en)
+[ORCID](https://orcid.org/0000-0002-4509-7294)
+[Durham Profile](https://www.durham.ac.uk/staff/denis-d-patterson/)
+:::
+
+::::: {.profile-lower}
+
+::: {.career}
 Before joining Durham, I was a postdoctoral researcher at Brandeis University with [Prof. Jonathan Touboul](https://scholarworks.brandeis.edu/esploro/profile/jonathan_touboul/overview) and subsequently at Princeton University in the group of [Prof. Simon Levin](https://slevin.princeton.edu/). I completed my PhD in Applied Mathematics at Dublin City University under the supervision of [Prof. John Appleby](https://www.dcu.ie/maths/people/john-appleby).
+:::
 
+::: {.profile-news}
 ## News
 
 - I am co-organising [Mathematical Approaches to Spatial Biology](https://sites.google.com/view/durham-spatial-biology/), a workshop at Durham University, 8–11 September 2026.
 - I am a member of [STOCHASTICA](https://www.cost.eu/actions/CA24104/) (COST Action CA24104), a European network on stochastic differential equations: computation, inference, and applications.
 
 I am always happy to hear from prospective PhD students and postdoctoral researchers interested in working with me — please [get in touch](mailto:denis.d.patterson@durham.ac.uk) or see the [Projects & Students](people.qmd) page for more information.
+:::
+
+:::::

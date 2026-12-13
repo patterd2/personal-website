@@ -9,292 +9,442 @@ body-classes: publications-page
 
 ### 2026
 
-**J. Paige, <u>D. D. Patterson</u> and A. Hastings** (2026).
-Towards a unified framework for multiple stable states in ecological systems.
-*Journal of the Royal Society Interface*, 23, 20260479.
-[[Open Access](https://doi.org/10.1098/rsif.2026.0479)] [[arXiv](https://arxiv.org/abs/2605.05966)]
+::: {.publication}
+**Towards a unified framework for multiple stable states in ecological systems.**
 
-**K. Shen, S. A. Levin and <u>D. D. Patterson</u>** (2026).
-Spatial modeling of forest-savanna bistability: impacts of fire dynamics and timescale separation.
-*Journal of Mathematical Biology*, 92, 44.
-[[Open Access](https://doi.org/10.1007/s00285-026-02363-9)]
+J. Paige, D. D. Patterson and A. Hastings (2026).
 
-**<u>D. D. Patterson</u>, L. M. Childs, I. J. Stopard, N. Chitnis, S. Serrato-Arroyo and M. A. Greischar** (2026).
-Immunity can impose a reproduction-survival tradeoff on human malaria parasites.
-*Evolution*, qpaf238.
-[[Open Access](https://doi.org/10.1093/evolut/qpaf238)]
+*Journal of the Royal Society Interface*, 23, 20260479. [Open Access](https://doi.org/10.1098/rsif.2026.0479) [arXiv](https://arxiv.org/abs/2605.05966)
+:::
+
+::: {.publication}
+**Spatial modeling of forest-savanna bistability: impacts of fire dynamics and timescale separation.**
+
+K. Shen, S. A. Levin and D. D. Patterson (2026).
+
+*Journal of Mathematical Biology*, 92, 44. [Open Access](https://doi.org/10.1007/s00285-026-02363-9)
+:::
+
+::: {.publication}
+**Immunity can impose a reproduction-survival tradeoff on human malaria parasites.**
+
+D. D. Patterson, L. M. Childs, I. J. Stopard, N. Chitnis, S. Serrato-Arroyo and M. A. Greischar (2026).
+
+*Evolution*, qpaf238. [Open Access](https://doi.org/10.1093/evolut/qpaf238)
+:::
 
 ### 2025
 
-**L. Xu, <u>D. D. Patterson</u>, S. A. Levin and J. Wang** (2025).
-Global stability and tipping point prediction of the coral reef ecosystem.
-*Earth System Dynamics*, 16, 1503.
-[[Open Access](https://esd.copernicus.org/articles/16/1503/2025/)]
+::: {.publication}
+**Global stability and tipping point prediction of the coral reef ecosystem.**
 
-**J. D. Touboul, J. Li, <u>D. D. Patterson</u> and S. A. Levin** (2025).
-New challenges in spatial ecology.
-*Japan Journal of Industrial and Applied Mathematics*.
-[[Open Access](https://doi.org/10.1007/s13160-025-00720-7)]
+L. Xu, D. D. Patterson, S. A. Levin and J. Wang (2025).
 
-**J. Siu, W. Wu, <u>D. D. Patterson</u>, S. A. Levin and J. Wang** (2025).
-Revealing physical mechanisms of pattern formation and switching in ecosystems via landscape and flux.
-*Advanced Science*, 2501776.
-[[Open Access](https://doi.org/10.1002/advs.202501776)]
+*Earth System Dynamics*, 16, 1503. [Open Access](https://esd.copernicus.org/articles/16/1503/2025/)
+:::
 
-**Z. Qu^\*^, <u>D. D. Patterson</u>^\*^, L. Childs, C. Edholm, J. Ponce, O. Prosper and L. Zhao** (2025).
-Mathematical modeling of malaria vaccination with seasonality and immune feedbacks.
-*PLoS Computational Biology*, 21(5), e1012988.
-[[Open Access](https://doi.org/10.1371/journal.pcbi.1012988)]
+::: {.publication}
+**New challenges in spatial ecology.**
+
+J. D. Touboul, J. Li, D. D. Patterson and S. A. Levin (2025).
+
+*Japan Journal of Industrial and Applied Mathematics*. [Open Access](https://doi.org/10.1007/s13160-025-00720-7)
+:::
+
+::: {.publication}
+**Revealing physical mechanisms of pattern formation and switching in ecosystems via landscape and flux.**
+
+J. Siu, W. Wu, D. D. Patterson, S. A. Levin and J. Wang (2025).
+
+*Advanced Science*, 2501776. [Open Access](https://doi.org/10.1002/advs.202501776)
+:::
+
+::: {.publication}
+**Mathematical modeling of malaria vaccination with seasonality and immune feedbacks.**
+
+Z. Qu^\*^, D. D. Patterson^\*^, L. Childs, C. Edholm, J. Ponce, O. Prosper and L. Zhao (2025).
+
+*PLoS Computational Biology*, 21(5), e1012988. [Open Access](https://doi.org/10.1371/journal.pcbi.1012988)
+:::
 
 ### 2024
 
-**<u>D. D. Patterson</u>, S. A. Levin, A. C. Staver and J. D. Touboul** (2024).
-Pattern formation in mesic savannas.
-*Bulletin of Mathematical Biology*, 86(3).
-[[Open Access](https://doi.org/10.1007/s11538-023-01231-7)]
+::: {.publication}
+**Pattern formation in mesic savannas.**
+
+D. D. Patterson, S. A. Levin, A. C. Staver and J. D. Touboul (2024).
+
+*Bulletin of Mathematical Biology*, 86(3). [Open Access](https://doi.org/10.1007/s11538-023-01231-7)
+:::
 
 ### 2023
 
-**<u>D. D. Patterson</u>, A. C. Staver, S. A. Levin and J. D. Touboul** (2023).
-Spatial dynamics with heterogeneity.
-*SIAM Journal on Applied Mathematics*, S225–S248.
-[[arXiv](https://arxiv.org/abs/2305.05007)] [[DOI](https://doi.org/10.1137/22M1509850)]
+::: {.publication}
+**Spatial dynamics with heterogeneity.**
 
-**L. Xu, <u>D. D. Patterson</u>, S. A. Levin and J. Wang** (2023).
-Non-equilibrium early-warning signals for critical transitions in ecological systems.
-*Proceedings of the National Academy of Sciences*, 120(5), e2218663120.
-[[DOI](https://doi.org/10.1073/pnas.2218663120)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9945981/)]
+D. D. Patterson, A. C. Staver, S. A. Levin and J. D. Touboul (2023).
 
-**Z. Qu^\*^, <u>D. D. Patterson</u>^\*^, L. Childs, C. Edholm, J. Ponce, O. Prosper and L. Zhao** (2023).
-Modeling immunity to malaria with an age-structured PDE framework.
-*SIAM Journal on Applied Mathematics*, 83(3), 1098–1125.
-[[arXiv](https://arxiv.org/abs/2112.12721)]
+*SIAM Journal on Applied Mathematics*, S225–S248. [arXiv](https://arxiv.org/abs/2305.05007) [DOI](https://doi.org/10.1137/22M1509850)
+:::
+
+::: {.publication}
+**Non-equilibrium early-warning signals for critical transitions in ecological systems.**
+
+L. Xu, D. D. Patterson, S. A. Levin and J. Wang (2023).
+
+*Proceedings of the National Academy of Sciences*, 120(5), e2218663120. [DOI](https://doi.org/10.1073/pnas.2218663120) [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9945981/)
+:::
+
+::: {.publication}
+**Modeling immunity to malaria with an age-structured PDE framework.**
+
+Z. Qu^\*^, D. D. Patterson^\*^, L. Childs, C. Edholm, J. Ponce, O. Prosper and L. Zhao (2023).
+
+*SIAM Journal on Applied Mathematics*, 83(3), 1098–1125. [arXiv](https://arxiv.org/abs/2112.12721)
+:::
 
 ### 2021
 
-**L. Xu, <u>D. D. Patterson</u>, A. C. Staver, S. A. Levin and J. Wang** (2021).
-Unifying deterministic and stochastic ecological dynamics via a landscape-flux approach.
-*Proceedings of the National Academy of Sciences*, 118(24), e2103779118.
-[[arXiv](https://arxiv.org/abs/2103.08198)]
+::: {.publication}
+**Unifying deterministic and stochastic ecological dynamics via a landscape-flux approach.**
 
-**J. Feng^\*^, W. H. Hsu^\*^, <u>D. D. Patterson</u>, C. S. Tseng, Z. H. Zhuang, H. W. Hsin, Y. T. Huang, A. Faedo, J. L. Rubenstein, J. D. Touboul and S. J. Chou** (2021).
-COUP-TFI specifies the medial entorhinal cortex identity and induces differential cell adhesion to determine the integrity of its boundary with neocortex.
-*Science Advances*, 7(27), eabf6808.
-[[DOI](https://doi.org/10.1126/sciadv.abf6808)]
+L. Xu, D. D. Patterson, A. C. Staver, S. A. Levin and J. Wang (2021).
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2021).
-Growth and fluctuation in perturbed nonlinear Volterra equations.
-*Applied Mathematics and Computation*, 396, 125938.
-[[arXiv](https://arxiv.org/abs/1612.00515)] [[DOI](https://doi.org/10.1016/j.amc.2020.125938)]
+*Proceedings of the National Academy of Sciences*, 118(24), e2103779118. [arXiv](https://arxiv.org/abs/2103.08198)
+:::
+
+::: {.publication}
+**COUP-TFI specifies the medial entorhinal cortex identity and induces differential cell adhesion to determine the integrity of its boundary with neocortex.**
+
+J. Feng^\*^, W. H. Hsu^\*^, D. D. Patterson, C. S. Tseng, Z. H. Zhuang, H. W. Hsin, Y. T. Huang, A. Faedo, J. L. Rubenstein, J. D. Touboul and S. J. Chou (2021).
+
+*Science Advances*, 7(27), eabf6808. [DOI](https://doi.org/10.1126/sciadv.abf6808)
+:::
+
+::: {.publication}
+**Growth and fluctuation in perturbed nonlinear Volterra equations.**
+
+J. A. D. Appleby and D. D. Patterson (2021).
+
+*Applied Mathematics and Computation*, 396, 125938. [arXiv](https://arxiv.org/abs/1612.00515) [DOI](https://doi.org/10.1016/j.amc.2020.125938)
+:::
 
 ### 2020
 
-**<u>D. D. Patterson</u>, A. C. Staver, S. A. Levin and J. D. Touboul** (2020).
-Probabilistic foundations of spatial mean-field models in ecology and applications.
-*SIAM Journal on Applied Dynamical Systems*, 19(4), 2682–2719.
-[[arXiv](https://arxiv.org/abs/1911.06770)]
+::: {.publication}
+**Probabilistic foundations of spatial mean-field models in ecology and applications.**
+
+D. D. Patterson, A. C. Staver, S. A. Levin and J. D. Touboul (2020).
+
+*SIAM Journal on Applied Dynamical Systems*, 19(4), 2682–2719. [arXiv](https://arxiv.org/abs/1911.06770)
+:::
 
 ### 2018
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2018).
-Blow-up and superexponential growth in superlinear Volterra equations.
-*Discrete and Continuous Dynamical Systems (Series A)*, 38(8), 3993–4017.
-[[arXiv](https://arxiv.org/abs/1710.07583)]
+::: {.publication}
+**Blow-up and superexponential growth in superlinear Volterra equations.**
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2018).
-Growth rates of sublinear functional and Volterra differential equations.
-*SIAM Journal on Mathematical Analysis*, 50(2), 2086–2110.
-[[arXiv](https://arxiv.org/abs/1602.06256)]
+J. A. D. Appleby and D. D. Patterson (2018).
+
+*Discrete and Continuous Dynamical Systems (Series A)*, 38(8), 3993–4017. [arXiv](https://arxiv.org/abs/1710.07583)
+:::
+
+::: {.publication}
+**Growth rates of sublinear functional and Volterra differential equations.**
+
+J. A. D. Appleby and D. D. Patterson (2018).
+
+*SIAM Journal on Mathematical Analysis*, 50(2), 2086–2110. [arXiv](https://arxiv.org/abs/1602.06256)
+:::
 
 ### 2017
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2017).
-Growth rates of solutions of superlinear ordinary differential equations.
-*Applied Mathematics Letters*, 71, 30–37.
-[[arXiv](https://arxiv.org/abs/1702.06427)]
+::: {.publication}
+**Growth rates of solutions of superlinear ordinary differential equations.**
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2017).
-Memory dependent growth in sublinear Volterra differential equations.
-*Journal of Integral Equations and Applications*, 29(4), 531–584.
-[[arXiv](https://arxiv.org/abs/1604.00945)]
+J. A. D. Appleby and D. D. Patterson (2017).
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2017).
-Hartman-Wintner growth results for sublinear functional differential equations.
-*Electronic Journal of Differential Equations*, 2017(21), 1–45.
-[[arXiv](https://arxiv.org/abs/1612.00512)]
+*Applied Mathematics Letters*, 71, 30–37. [arXiv](https://arxiv.org/abs/1702.06427)
+:::
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2017).
-Large fluctuations and growth rates of linear Volterra summation equations.
-*Journal of Difference Equations and Applications*, 23(6), 1047–1080.
-[[arXiv](https://arxiv.org/abs/1610.02835)]
+::: {.publication}
+**Memory dependent growth in sublinear Volterra differential equations.**
+
+J. A. D. Appleby and D. D. Patterson (2017).
+
+*Journal of Integral Equations and Applications*, 29(4), 531–584. [arXiv](https://arxiv.org/abs/1604.00945)
+:::
+
+::: {.publication}
+**Hartman-Wintner growth results for sublinear functional differential equations.**
+
+J. A. D. Appleby and D. D. Patterson (2017).
+
+*Electronic Journal of Differential Equations*, 2017(21), 1–45. [arXiv](https://arxiv.org/abs/1612.00512)
+:::
+
+::: {.publication}
+**Large fluctuations and growth rates of linear Volterra summation equations.**
+
+J. A. D. Appleby and D. D. Patterson (2017).
+
+*Journal of Difference Equations and Applications*, 23(6), 1047–1080. [arXiv](https://arxiv.org/abs/1610.02835)
+:::
 
 ### 2016
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2016).
-Classification of convergence rates of solutions of perturbed ordinary differential equations with regularly varying nonlinearity.
-*Electronic Journal of Qualitative Theory of Differential Equations*, Proceedings of the 10th Colloquium on the Qualitative Theory of Differential Equations, 3, 1–38.
-[[arXiv](https://arxiv.org/abs/1303.3345)]
+::: {.publication}
+**Classification of convergence rates of solutions of perturbed ordinary differential equations with regularly varying nonlinearity.**
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2016).
-On the admissibility of unboundedness properties of forced deterministic and stochastic sublinear Volterra summation equations.
-*Electronic Journal of Qualitative Theory of Differential Equations*, 2016(63), 1–44.
-[[arXiv](https://arxiv.org/abs/1607.00419)]
+J. A. D. Appleby and D. D. Patterson (2016).
+
+*Electronic Journal of Qualitative Theory of Differential Equations*, Proceedings of the 10th Colloquium on the Qualitative Theory of Differential Equations, 3, 1–38. [arXiv](https://arxiv.org/abs/1303.3345)
+:::
+
+::: {.publication}
+**On the admissibility of unboundedness properties of forced deterministic and stochastic sublinear Volterra summation equations.**
+
+J. A. D. Appleby and D. D. Patterson (2016).
+
+*Electronic Journal of Qualitative Theory of Differential Equations*, 2016(63), 1–44. [arXiv](https://arxiv.org/abs/1607.00419)
+:::
 
 ### 2015
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>^\*^** (2015).
-Subexponential growth rates in functional differential equations.
-*Discrete and Continuous Dynamical Systems Supplement* (2015), 56–65.
-[[arXiv](https://arxiv.org/abs/1409.4201)]
+::: {.publication}
+**Subexponential growth rates in functional differential equations.**
+
+J. A. D. Appleby and D. D. Patterson^\*^ (2015).
+
+*Discrete and Continuous Dynamical Systems Supplement* (2015), 56–65. [arXiv](https://arxiv.org/abs/1409.4201)
+:::
 
 ### 2014
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2014).
-On necessary and sufficient conditions for preserving convergence rates to equilibrium in deterministically and stochastically perturbed differential equations with regularly varying nonlinearity.
-In *Recent Advances in Delay Differential and Difference Equations*, Springer Proceedings in Mathematics & Statistics 94, 1–85.
-[[arXiv](https://arxiv.org/abs/1409.1024)]
+::: {.publication}
+**On necessary and sufficient conditions for preserving convergence rates to equilibrium in deterministically and stochastically perturbed differential equations with regularly varying nonlinearity.**
+
+J. A. D. Appleby and D. D. Patterson (2014).
+
+In *Recent Advances in Delay Differential and Difference Equations*, Springer Proceedings in Mathematics & Statistics 94, 1–85. [arXiv](https://arxiv.org/abs/1409.1024)
+:::
 
 ## By Topic
 
 ### Mathematical Ecology
 
-**J. Paige, <u>D. D. Patterson</u> and A. Hastings** (2026).
-Towards a unified framework for multiple stable states in ecological systems.
-*Journal of the Royal Society Interface*, 23, 20260479.
-[[Open Access](https://doi.org/10.1098/rsif.2026.0479)] [[arXiv](https://arxiv.org/abs/2605.05966)]
+::: {.publication}
+**Towards a unified framework for multiple stable states in ecological systems.**
 
-**K. Shen, S. A. Levin and <u>D. D. Patterson</u>** (2026).
-Spatial modeling of forest-savanna bistability: impacts of fire dynamics and timescale separation.
-*Journal of Mathematical Biology*, 92, 44.
-[[Open Access](https://doi.org/10.1007/s00285-026-02363-9)]
+J. Paige, D. D. Patterson and A. Hastings (2026).
 
-**L. Xu, <u>D. D. Patterson</u>, S. A. Levin and J. Wang** (2025).
-Global stability and tipping point prediction of the coral reef ecosystem.
-*Earth System Dynamics*, 16, 1503.
-[[Open Access](https://esd.copernicus.org/articles/16/1503/2025/)]
+*Journal of the Royal Society Interface*, 23, 20260479. [Open Access](https://doi.org/10.1098/rsif.2026.0479) [arXiv](https://arxiv.org/abs/2605.05966)
+:::
 
-**J. D. Touboul, J. Li, <u>D. D. Patterson</u> and S. A. Levin** (2025).
-New challenges in spatial ecology.
-*Japan Journal of Industrial and Applied Mathematics*.
-[[Open Access](https://doi.org/10.1007/s13160-025-00720-7)]
+::: {.publication}
+**Spatial modeling of forest-savanna bistability: impacts of fire dynamics and timescale separation.**
 
-**J. Siu, W. Wu, <u>D. D. Patterson</u>, S. A. Levin and J. Wang** (2025).
-Revealing physical mechanisms of pattern formation and switching in ecosystems via landscape and flux.
-*Advanced Science*, 2501776.
-[[Open Access](https://doi.org/10.1002/advs.202501776)]
+K. Shen, S. A. Levin and D. D. Patterson (2026).
 
-**<u>D. D. Patterson</u>, S. A. Levin, A. C. Staver and J. D. Touboul** (2024).
-Pattern formation in mesic savannas.
-*Bulletin of Mathematical Biology*, 86(3).
-[[Open Access](https://doi.org/10.1007/s11538-023-01231-7)]
+*Journal of Mathematical Biology*, 92, 44. [Open Access](https://doi.org/10.1007/s00285-026-02363-9)
+:::
 
-**<u>D. D. Patterson</u>, A. C. Staver, S. A. Levin and J. D. Touboul** (2023).
-Spatial dynamics with heterogeneity.
-*SIAM Journal on Applied Mathematics*, S225–S248.
-[[arXiv](https://arxiv.org/abs/2305.05007)] [[DOI](https://doi.org/10.1137/22M1509850)]
+::: {.publication}
+**Global stability and tipping point prediction of the coral reef ecosystem.**
 
-**L. Xu, <u>D. D. Patterson</u>, S. A. Levin and J. Wang** (2023).
-Non-equilibrium early-warning signals for critical transitions in ecological systems.
-*Proceedings of the National Academy of Sciences*, 120(5), e2218663120.
-[[DOI](https://doi.org/10.1073/pnas.2218663120)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9945981/)]
+L. Xu, D. D. Patterson, S. A. Levin and J. Wang (2025).
 
-**L. Xu, <u>D. D. Patterson</u>, A. C. Staver, S. A. Levin and J. Wang** (2021).
-Unifying deterministic and stochastic ecological dynamics via a landscape-flux approach.
-*Proceedings of the National Academy of Sciences*, 118(24), e2103779118.
-[[arXiv](https://arxiv.org/abs/2103.08198)]
+*Earth System Dynamics*, 16, 1503. [Open Access](https://esd.copernicus.org/articles/16/1503/2025/)
+:::
 
-**<u>D. D. Patterson</u>, A. C. Staver, S. A. Levin and J. D. Touboul** (2020).
-Probabilistic foundations of spatial mean-field models in ecology and applications.
-*SIAM Journal on Applied Dynamical Systems*, 19(4), 2682–2719.
-[[arXiv](https://arxiv.org/abs/1911.06770)]
+::: {.publication}
+**New challenges in spatial ecology.**
+
+J. D. Touboul, J. Li, D. D. Patterson and S. A. Levin (2025).
+
+*Japan Journal of Industrial and Applied Mathematics*. [Open Access](https://doi.org/10.1007/s13160-025-00720-7)
+:::
+
+::: {.publication}
+**Revealing physical mechanisms of pattern formation and switching in ecosystems via landscape and flux.**
+
+J. Siu, W. Wu, D. D. Patterson, S. A. Levin and J. Wang (2025).
+
+*Advanced Science*, 2501776. [Open Access](https://doi.org/10.1002/advs.202501776)
+:::
+
+::: {.publication}
+**Pattern formation in mesic savannas.**
+
+D. D. Patterson, S. A. Levin, A. C. Staver and J. D. Touboul (2024).
+
+*Bulletin of Mathematical Biology*, 86(3). [Open Access](https://doi.org/10.1007/s11538-023-01231-7)
+:::
+
+::: {.publication}
+**Spatial dynamics with heterogeneity.**
+
+D. D. Patterson, A. C. Staver, S. A. Levin and J. D. Touboul (2023).
+
+*SIAM Journal on Applied Mathematics*, S225–S248. [arXiv](https://arxiv.org/abs/2305.05007) [DOI](https://doi.org/10.1137/22M1509850)
+:::
+
+::: {.publication}
+**Non-equilibrium early-warning signals for critical transitions in ecological systems.**
+
+L. Xu, D. D. Patterson, S. A. Levin and J. Wang (2023).
+
+*Proceedings of the National Academy of Sciences*, 120(5), e2218663120. [DOI](https://doi.org/10.1073/pnas.2218663120) [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9945981/)
+:::
+
+::: {.publication}
+**Unifying deterministic and stochastic ecological dynamics via a landscape-flux approach.**
+
+L. Xu, D. D. Patterson, A. C. Staver, S. A. Levin and J. Wang (2021).
+
+*Proceedings of the National Academy of Sciences*, 118(24), e2103779118. [arXiv](https://arxiv.org/abs/2103.08198)
+:::
+
+::: {.publication}
+**Probabilistic foundations of spatial mean-field models in ecology and applications.**
+
+D. D. Patterson, A. C. Staver, S. A. Levin and J. D. Touboul (2020).
+
+*SIAM Journal on Applied Dynamical Systems*, 19(4), 2682–2719. [arXiv](https://arxiv.org/abs/1911.06770)
+:::
 
 ### Mathematical Epidemiology: Malaria
 
-**<u>D. D. Patterson</u>, L. M. Childs, I. J. Stopard, N. Chitnis, S. Serrato-Arroyo and M. A. Greischar** (2026).
-Immunity can impose a reproduction-survival tradeoff on human malaria parasites.
-*Evolution*, qpaf238.
-[[Open Access](https://doi.org/10.1093/evolut/qpaf238)]
+::: {.publication}
+**Immunity can impose a reproduction-survival tradeoff on human malaria parasites.**
 
-**Z. Qu^\*^, <u>D. D. Patterson</u>^\*^, L. Childs, C. Edholm, J. Ponce, O. Prosper and L. Zhao** (2025).
-Mathematical modeling of malaria vaccination with seasonality and immune feedbacks.
-*PLoS Computational Biology*, 21(5), e1012988.
-[[Open Access](https://doi.org/10.1371/journal.pcbi.1012988)]
+D. D. Patterson, L. M. Childs, I. J. Stopard, N. Chitnis, S. Serrato-Arroyo and M. A. Greischar (2026).
 
-**Z. Qu^\*^, <u>D. D. Patterson</u>^\*^, L. Childs, C. Edholm, J. Ponce, O. Prosper and L. Zhao** (2023).
-Modeling immunity to malaria with an age-structured PDE framework.
-*SIAM Journal on Applied Mathematics*, 83(3), 1098–1125.
-[[arXiv](https://arxiv.org/abs/2112.12721)]
+*Evolution*, qpaf238. [Open Access](https://doi.org/10.1093/evolut/qpaf238)
+:::
+
+::: {.publication}
+**Mathematical modeling of malaria vaccination with seasonality and immune feedbacks.**
+
+Z. Qu^\*^, D. D. Patterson^\*^, L. Childs, C. Edholm, J. Ponce, O. Prosper and L. Zhao (2025).
+
+*PLoS Computational Biology*, 21(5), e1012988. [Open Access](https://doi.org/10.1371/journal.pcbi.1012988)
+:::
+
+::: {.publication}
+**Modeling immunity to malaria with an age-structured PDE framework.**
+
+Z. Qu^\*^, D. D. Patterson^\*^, L. Childs, C. Edholm, J. Ponce, O. Prosper and L. Zhao (2023).
+
+*SIAM Journal on Applied Mathematics*, 83(3), 1098–1125. [arXiv](https://arxiv.org/abs/2112.12721)
+:::
 
 ### Mathematical Modelling: Developmental Biology
 
-**J. Feng^\*^, W. H. Hsu^\*^, <u>D. D. Patterson</u>, C. S. Tseng, Z. H. Zhuang, H. W. Hsin, Y. T. Huang, A. Faedo, J. L. Rubenstein, J. D. Touboul and S. J. Chou** (2021).
-COUP-TFI specifies the medial entorhinal cortex identity and induces differential cell adhesion to determine the integrity of its boundary with neocortex.
-*Science Advances*, 7(27), eabf6808.
-[[DOI](https://doi.org/10.1126/sciadv.abf6808)]
+::: {.publication}
+**COUP-TFI specifies the medial entorhinal cortex identity and induces differential cell adhesion to determine the integrity of its boundary with neocortex.**
+
+J. Feng^\*^, W. H. Hsu^\*^, D. D. Patterson, C. S. Tseng, Z. H. Zhuang, H. W. Hsin, Y. T. Huang, A. Faedo, J. L. Rubenstein, J. D. Touboul and S. J. Chou (2021).
+
+*Science Advances*, 7(27), eabf6808. [DOI](https://doi.org/10.1126/sciadv.abf6808)
+:::
 
 ### Functional Differential Equations
 
 #### Finite-time blow-up of systems with memory
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2018).
-Blow-up and superexponential growth in superlinear Volterra equations.
-*Discrete and Continuous Dynamical Systems (Series A)*, 38(8), 3993–4017.
-[[arXiv](https://arxiv.org/abs/1710.07583)]
+::: {.publication}
+**Blow-up and superexponential growth in superlinear Volterra equations.**
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2017).
-Growth rates of solutions of superlinear ordinary differential equations.
-*Applied Mathematics Letters*, 71, 30–37.
-[[arXiv](https://arxiv.org/abs/1702.06427)]
+J. A. D. Appleby and D. D. Patterson (2018).
+
+*Discrete and Continuous Dynamical Systems (Series A)*, 38(8), 3993–4017. [arXiv](https://arxiv.org/abs/1710.07583)
+:::
+
+::: {.publication}
+**Growth rates of solutions of superlinear ordinary differential equations.**
+
+J. A. D. Appleby and D. D. Patterson (2017).
+
+*Applied Mathematics Letters*, 71, 30–37. [arXiv](https://arxiv.org/abs/1702.06427)
+:::
 
 #### Growth rates of systems with memory
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2021).
-Growth and fluctuation in perturbed nonlinear Volterra equations.
-*Applied Mathematics and Computation*, 396, 125938.
-[[arXiv](https://arxiv.org/abs/1612.00515)] [[DOI](https://doi.org/10.1016/j.amc.2020.125938)]
+::: {.publication}
+**Growth and fluctuation in perturbed nonlinear Volterra equations.**
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2018).
-Growth rates of sublinear functional and Volterra differential equations.
-*SIAM Journal on Mathematical Analysis*, 50(2), 2086–2110.
-[[arXiv](https://arxiv.org/abs/1602.06256)]
+J. A. D. Appleby and D. D. Patterson (2021).
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2017).
-Memory dependent growth in sublinear Volterra differential equations.
-*Journal of Integral Equations and Applications*, 29(4), 531–584.
-[[arXiv](https://arxiv.org/abs/1604.00945)]
+*Applied Mathematics and Computation*, 396, 125938. [arXiv](https://arxiv.org/abs/1612.00515) [DOI](https://doi.org/10.1016/j.amc.2020.125938)
+:::
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2017).
-Hartman-Wintner growth results for sublinear functional differential equations.
-*Electronic Journal of Differential Equations*, 2017(21), 1–45.
-[[arXiv](https://arxiv.org/abs/1612.00512)]
+::: {.publication}
+**Growth rates of sublinear functional and Volterra differential equations.**
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>^\*^** (2015).
-Subexponential growth rates in functional differential equations.
-*Discrete and Continuous Dynamical Systems Supplement* (2015), 56–65.
-[[arXiv](https://arxiv.org/abs/1409.4201)]
+J. A. D. Appleby and D. D. Patterson (2018).
+
+*SIAM Journal on Mathematical Analysis*, 50(2), 2086–2110. [arXiv](https://arxiv.org/abs/1602.06256)
+:::
+
+::: {.publication}
+**Memory dependent growth in sublinear Volterra differential equations.**
+
+J. A. D. Appleby and D. D. Patterson (2017).
+
+*Journal of Integral Equations and Applications*, 29(4), 531–584. [arXiv](https://arxiv.org/abs/1604.00945)
+:::
+
+::: {.publication}
+**Hartman-Wintner growth results for sublinear functional differential equations.**
+
+J. A. D. Appleby and D. D. Patterson (2017).
+
+*Electronic Journal of Differential Equations*, 2017(21), 1–45. [arXiv](https://arxiv.org/abs/1612.00512)
+:::
+
+::: {.publication}
+**Subexponential growth rates in functional differential equations.**
+
+J. A. D. Appleby and D. D. Patterson^\*^ (2015).
+
+*Discrete and Continuous Dynamical Systems Supplement* (2015), 56–65. [arXiv](https://arxiv.org/abs/1409.4201)
+:::
 
 #### Discrete systems with memory
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2017).
-Large fluctuations and growth rates of linear Volterra summation equations.
-*Journal of Difference Equations and Applications*, 23(6), 1047–1080.
-[[arXiv](https://arxiv.org/abs/1610.02835)]
+::: {.publication}
+**Large fluctuations and growth rates of linear Volterra summation equations.**
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2016).
-On the admissibility of unboundedness properties of forced deterministic and stochastic sublinear Volterra summation equations.
-*Electronic Journal of Qualitative Theory of Differential Equations*, 2016(63), 1–44.
-[[arXiv](https://arxiv.org/abs/1607.00419)]
+J. A. D. Appleby and D. D. Patterson (2017).
+
+*Journal of Difference Equations and Applications*, 23(6), 1047–1080. [arXiv](https://arxiv.org/abs/1610.02835)
+:::
+
+::: {.publication}
+**On the admissibility of unboundedness properties of forced deterministic and stochastic sublinear Volterra summation equations.**
+
+J. A. D. Appleby and D. D. Patterson (2016).
+
+*Electronic Journal of Qualitative Theory of Differential Equations*, 2016(63), 1–44. [arXiv](https://arxiv.org/abs/1607.00419)
+:::
 
 #### Convergence rates of stable solutions
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2016).
-Classification of convergence rates of solutions of perturbed ordinary differential equations with regularly varying nonlinearity.
-*Electronic Journal of Qualitative Theory of Differential Equations*, Proceedings of the 10th Colloquium on the Qualitative Theory of Differential Equations, 3, 1–38.
-[[arXiv](https://arxiv.org/abs/1303.3345)]
+::: {.publication}
+**Classification of convergence rates of solutions of perturbed ordinary differential equations with regularly varying nonlinearity.**
 
-**J. A. D. Appleby and <u>D. D. Patterson</u>** (2014).
-On necessary and sufficient conditions for preserving convergence rates to equilibrium in deterministically and stochastically perturbed differential equations with regularly varying nonlinearity.
-In *Recent Advances in Delay Differential and Difference Equations*, Springer Proceedings in Mathematics & Statistics 94, 1–85.
-[[arXiv](https://arxiv.org/abs/1409.1024)]
+J. A. D. Appleby and D. D. Patterson (2016).
+
+*Electronic Journal of Qualitative Theory of Differential Equations*, Proceedings of the 10th Colloquium on the Qualitative Theory of Differential Equations, 3, 1–38. [arXiv](https://arxiv.org/abs/1303.3345)
+:::
+
+::: {.publication}
+**On necessary and sufficient conditions for preserving convergence rates to equilibrium in deterministically and stochastically perturbed differential equations with regularly varying nonlinearity.**
+
+J. A. D. Appleby and D. D. Patterson (2014).
+
+In *Recent Advances in Delay Differential and Difference Equations*, Springer Proceedings in Mathematics & Statistics 94, 1–85. [arXiv](https://arxiv.org/abs/1409.1024)
+:::
 
 :::

@@ -1,6 +1,9 @@
 ---
 title: "The Mathematics of Coexistence"
 toc: true
+lightbox:
+  match: auto
+  effect: none
 ---
 *The following project proposal is for **fourth-year (MMath) students** taking the Mathematical Sciences final-year project module for the academic year 2026/2027.*
 

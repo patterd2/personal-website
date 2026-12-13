@@ -1,6 +1,10 @@
 ---
 title: Projects & Students
 body-classes: people-page
+toc: true
+toc-depth: 2
+filters:
+  - student-tables.lua
 ---
 
 I am actively working on projects in microbial ecology (dynamical systems/applied PDE), forest-savanna models (mean-field theory/applied PDE), and mathematical epidemiology (within-host malaria models/applied PDE). Please [get in touch](mailto:denis.d.patterson@durham.ac.uk) to discuss the specifics of potential research projects and funding.

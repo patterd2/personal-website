@@ -39,7 +39,10 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-e1a5c8363afafaef2c763b6775fbf3ca.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c7e1ae6c76acb2c5c64237c6cdceb5c3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-f421244ae3d6a88db20f561ee8e481f2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -67,15 +70,6 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-P1970XP1S5"></script>
-
-<script type="text/javascript">
-
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-P1970XP1S5', { 'anonymize_ip': true});
-</script>
 <style>
 
       .quarto-title-block .quarto-title-banner h1,
@@ -225,7 +219,11 @@ window.Quarto = {
 <p>This project explores the theoretical foundations and practical applications of <em>numerical bifurcation analysis</em>, an essential technique for understanding how the qualitative behaviour of dynamical systems evolves as system parameters change. The group phase of the project will focus on the theoretical foundations of bifurcation theory. Students will study fixed points and their stability, and learn how to classify bifurcation types , including saddle-node, pitchfork, and Hopf bifurcations, using techniques from dynamical systems theory. Students will also encounter more advanced objects such as stable and unstable manifolds and homoclinic and heteroclinic connections. A key focus will be on numerical techniques for computing bifurcation diagrams, including <strong>pseudo-arclength continuation</strong> and <strong>deflation algorithms</strong>.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="assets/bif_diagrams.svg" class="img-fluid figure-img" style="width:90.0%"></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="assets/bif_diagrams.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Bifurcation diagrams of a forest-savanna model from “Pattern formation in Mesic Savannas”, Patterson et al.&nbsp;(2024). The forest tree birth rate (\alpha) is on the x-axis in all panels. The resource parameter is denoted by r, and G is the proportion of the ecosystem occupied by grass. Panels A/B are one-parameter bifurcation diagrams: red curves are stable steady-state solutions, black curves are unstable; blue dots mark transcritical bifurcations and magenta dots mark saddle-node bifurcations. Panel C is a two-parameter bifurcation diagram: blue curves trace transcritical bifurcations and magenta curves trace saddle-node bifurcations."><img src="assets/bif_diagrams.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%" alt="Bifurcation diagrams of a forest-savanna model from “Pattern formation in Mesic Savannas”, Patterson et al.&nbsp;(2024). The forest tree birth rate (\alpha) is on the x-axis in all panels. The resource parameter is denoted by r, and G is the proportion of the ecosystem occupied by grass. Panels A/B are one-parameter bifurcation diagrams: red curves are stable steady-state solutions, black curves are unstable; blue dots mark transcritical bifurcations and magenta dots mark saddle-node bifurcations. Panel C is a two-parameter bifurcation diagram: blue curves trace transcritical bifurcations and magenta curves trace saddle-node bifurcations."></a></p>
+</figure>
+</div>
 <figcaption>Bifurcation diagrams of a forest-savanna model from “Pattern formation in Mesic Savannas”, Patterson et al.&nbsp;(2024). The forest tree birth rate (<span class="math inline">\(\alpha\)</span>) is on the <span class="math inline">\(x\)</span>-axis in all panels. The resource parameter is denoted by <span class="math inline">\(r\)</span>, and <span class="math inline">\(G\)</span> is the proportion of the ecosystem occupied by grass. Panels A/B are one-parameter bifurcation diagrams: red curves are stable steady-state solutions, black curves are unstable; blue dots mark transcritical bifurcations and magenta dots mark saddle-node bifurcations. Panel C is a two-parameter bifurcation diagram: blue curves trace transcritical bifurcations and magenta curves trace saddle-node bifurcations.</figcaption>
 </figure>
 </div>
@@ -265,6 +263,29 @@ window.Quarto = {
 </section>
 
 </main> <!-- /main -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const contents = document.querySelector("#TOC");
+  if (!contents) return;
+
+  const menu = document.createElement("details");
+  menu.className = "mobile-contents";
+  const summary = document.createElement("summary");
+  summary.textContent = contents.querySelector("h2").textContent;
+  const navigation = document.createElement("nav");
+  navigation.setAttribute("aria-label", summary.textContent);
+
+  for (const section of contents.querySelectorAll("a[data-scroll-target]")) {
+    const link = document.createElement("a");
+    link.href = section.getAttribute("href");
+    link.textContent = section.textContent;
+    link.addEventListener("click", () => { menu.open = false; });
+    navigation.append(link);
+  }
+  menu.append(summary, navigation);
+  document.querySelector("main").prepend(menu);
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -683,6 +704,38 @@ window.Quarto = {
 </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"none","descPosition":"bottom","loop":false,"openEffect":"none","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

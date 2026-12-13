@@ -39,7 +39,10 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-e1a5c8363afafaef2c763b6775fbf3ca.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c7e1ae6c76acb2c5c64237c6cdceb5c3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-f421244ae3d6a88db20f561ee8e481f2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -67,15 +70,6 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-P1970XP1S5"></script>
-
-<script type="text/javascript">
-
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-P1970XP1S5', { 'anonymize_ip': true});
-</script>
 <style>
 
       .quarto-title-block .quarto-title-banner h1,
@@ -97,7 +91,7 @@ background: #1e2d3d;
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
@@ -168,7 +162,17 @@ background: #1e2d3d;
   </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#mathematical-ecology" id="toc-mathematical-ecology" class="nav-link active" data-scroll-target="#mathematical-ecology">Mathematical Ecology</a></li>
+  <li><a href="#mathematical-epidemiology-malaria" id="toc-mathematical-epidemiology-malaria" class="nav-link" data-scroll-target="#mathematical-epidemiology-malaria">Mathematical Epidemiology: Malaria</a></li>
+  <li><a href="#functional-differential-equations" id="toc-functional-differential-equations" class="nav-link" data-scroll-target="#functional-differential-equations">Functional Differential Equations</a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content quarto-banner-title-block" id="quarto-document-content">
 
@@ -180,6 +184,16 @@ background: #1e2d3d;
 <section id="mathematical-ecology" class="level2">
 <h2 class="anchored" data-anchor-id="mathematical-ecology">Mathematical Ecology</h2>
 <p>My ecology research focuses on <strong>spatial models of vegetation dynamics</strong> (especially forest-savanna ecosystems), <strong>alternative stable states</strong>, and <strong>critical transitions</strong> (abrupt regime shifts). Central themes are understanding how spatial heterogeneity and noise interact to shape the stability landscapes of ecosystems, and developing early-warning indicators for impending transitions.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="assets/spatial_plot_combined.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="A1–A4: Comparison of waves of invasion in the stochastic model versus the solution of the integro-differential equations (IDEs) governing the law of the stochastic model. B1–B2: Front pinning in an interacting particle system versus solution of governing IDEs (heterogeneous medium). B3: Solutions overlaid with bifurcation diagram of the non-spatial system."><img src="assets/spatial_plot_combined.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%" alt="A1–A4: Comparison of waves of invasion in the stochastic model versus the solution of the integro-differential equations (IDEs) governing the law of the stochastic model. B1–B2: Front pinning in an interacting particle system versus solution of governing IDEs (heterogeneous medium). B3: Solutions overlaid with bifurcation diagram of the non-spatial system."></a></p>
+</figure>
+</div>
+<figcaption>A1–A4: Comparison of waves of invasion in the stochastic model versus the solution of the integro-differential equations (IDEs) governing the law of the stochastic model. B1–B2: Front pinning in an interacting particle system versus solution of governing IDEs (heterogeneous medium). B3: Solutions overlaid with bifurcation diagram of the non-spatial system.</figcaption>
+</figure>
+</div>
 <p><strong>Mathematical methods:</strong> stochastic interacting particle systems, spatial mean-field theory (propagation of chaos), integro-differential equations (IDEs), bifurcation analysis, pattern formation theory, and non-equilibrium landscape–flux analysis.</p>
 <p><strong>Key results:</strong></p>
 <ul>
@@ -188,12 +202,6 @@ background: #1e2d3d;
 <li>Non-equilibrium early-warning signals for critical transitions in ecological systems (<em>PNAS</em>, 2023)</li>
 <li>Pattern formation and bifurcation structure in forest-savanna systems (<em>Bull. Math. Biol.</em>, 2024)</li>
 </ul>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="assets/spatial_plot_combined.png" class="img-fluid figure-img" style="width:90.0%"></p>
-<figcaption>A1–A4: Comparison of waves of invasion in the stochastic model versus the solution of the integro-differential equations (IDEs) governing the law of the stochastic model. B1–B2: Front pinning in an interacting particle system versus solution of governing IDEs (heterogeneous medium). B3: Solutions overlaid with bifurcation diagram of the non-spatial system.</figcaption>
-</figure>
-</div>
 </section>
 <section id="mathematical-epidemiology-malaria" class="level2">
 <h2 class="anchored" data-anchor-id="mathematical-epidemiology-malaria">Mathematical Epidemiology: Malaria</h2>
@@ -207,7 +215,11 @@ background: #1e2d3d;
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="assets/nonconstant.png" class="img-fluid figure-img" style="width:80.0%"></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="assets/nonconstant.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Left: Optimal nonconstant and constant parasite investment strategies from our within-host mathematical model with immune response. Right: Comparison of temporal host infectiousness profiles for the optimal strategies."><img src="assets/nonconstant.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:80.0%" alt="Left: Optimal nonconstant and constant parasite investment strategies from our within-host mathematical model with immune response. Right: Comparison of temporal host infectiousness profiles for the optimal strategies."></a></p>
+</figure>
+</div>
 <figcaption>Left: Optimal nonconstant and constant parasite investment strategies from our within-host mathematical model with immune response. Right: Comparison of temporal host infectiousness profiles for the optimal strategies.</figcaption>
 </figure>
 </div>
@@ -224,7 +236,11 @@ background: #1e2d3d;
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="assets/stochastic_bounds.png" class="img-fluid figure-img" style="width:70.0%"></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="assets/stochastic_bounds.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Simulations illustrating the sharpness of almost sure asymptotic bounds on solutions for nonlinear stochastic FDEs developed in the works below (see Appleby and Patterson, AMC (2021) for details)."><img src="assets/stochastic_bounds.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%" alt="Simulations illustrating the sharpness of almost sure asymptotic bounds on solutions for nonlinear stochastic FDEs developed in the works below (see Appleby and Patterson, AMC (2021) for details)."></a></p>
+</figure>
+</div>
 <figcaption>Simulations illustrating the sharpness of almost sure asymptotic bounds on solutions for nonlinear stochastic FDEs developed in the works below (see Appleby and Patterson, AMC (2021) for details).</figcaption>
 </figure>
 </div>
@@ -233,6 +249,29 @@ background: #1e2d3d;
 </section>
 
 </main> <!-- /main -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const contents = document.querySelector("#TOC");
+  if (!contents) return;
+
+  const menu = document.createElement("details");
+  menu.className = "mobile-contents";
+  const summary = document.createElement("summary");
+  summary.textContent = contents.querySelector("h2").textContent;
+  const navigation = document.createElement("nav");
+  navigation.setAttribute("aria-label", summary.textContent);
+
+  for (const section of contents.querySelectorAll("a[data-scroll-target]")) {
+    const link = document.createElement("a");
+    link.href = section.getAttribute("href");
+    link.textContent = section.textContent;
+    link.addEventListener("click", () => { menu.open = false; });
+    navigation.append(link);
+  }
+  menu.append(summary, navigation);
+  document.querySelector("main").prepend(menu);
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -651,6 +690,38 @@ background: #1e2d3d;
 </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"none","descPosition":"bottom","loop":false,"openEffect":"none","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

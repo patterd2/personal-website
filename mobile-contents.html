@@ -1,0 +1,23 @@
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const contents = document.querySelector("#TOC");
+  if (!contents) return;
+
+  const menu = document.createElement("details");
+  menu.className = "mobile-contents";
+  const summary = document.createElement("summary");
+  summary.textContent = contents.querySelector("h2").textContent;
+  const navigation = document.createElement("nav");
+  navigation.setAttribute("aria-label", summary.textContent);
+
+  for (const section of contents.querySelectorAll("a[data-scroll-target]")) {
+    const link = document.createElement("a");
+    link.href = section.getAttribute("href");
+    link.textContent = section.textContent;
+    link.addEventListener("click", () => { menu.open = false; });
+    navigation.append(link);
+  }
+  menu.append(summary, navigation);
+  document.querySelector("main").prepend(menu);
+});
+</script>

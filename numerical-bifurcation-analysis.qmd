@@ -1,6 +1,9 @@
 ---
 title: "Numerical Bifurcation Analysis"
 toc: true
+lightbox:
+  match: auto
+  effect: none
 ---
 
 *The following project proposal is for **third-year students** taking the mathematical sciences final-year undergraduate project module for the academic year 2026/2027.*

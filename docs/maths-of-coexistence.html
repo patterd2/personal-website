@@ -39,7 +39,10 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-e1a5c8363afafaef2c763b6775fbf3ca.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c7e1ae6c76acb2c5c64237c6cdceb5c3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-f421244ae3d6a88db20f561ee8e481f2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -67,15 +70,6 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-P1970XP1S5"></script>
-
-<script type="text/javascript">
-
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-P1970XP1S5', { 'anonymize_ip': true});
-</script>
 <style>
 
       .quarto-title-block .quarto-title-banner h1,
@@ -204,7 +198,11 @@ background: #1e2d3d;
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="assets/lv_competition.png" class="img-fluid figure-img" style="width:85.0%"></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="assets/lv_competition.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="The four qualitative outcomes of two-species Lotka–Volterra competition, determined by the relative positions of the zero-net-growth isoclines. Stable coexistence (A) requires each species to limit its own growth more than it limits its competitor’s; the other cases yield competitive exclusion (B, C) or bistability where the first species to establish wins (D)."><img src="assets/lv_competition.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:85.0%" alt="The four qualitative outcomes of two-species Lotka–Volterra competition, determined by the relative positions of the zero-net-growth isoclines. Stable coexistence (A) requires each species to limit its own growth more than it limits its competitor’s; the other cases yield competitive exclusion (B, C) or bistability where the first species to establish wins (D)."></a></p>
+</figure>
+</div>
 <figcaption>The four qualitative outcomes of two-species Lotka–Volterra competition, determined by the relative positions of the zero-net-growth isoclines. Stable coexistence (A) requires each species to limit its own growth more than it limits its competitor’s; the other cases yield competitive exclusion (B, C) or bistability where the first species to establish wins (D).</figcaption>
 </figure>
 </div>
@@ -242,6 +240,29 @@ background: #1e2d3d;
 </section>
 
 </main> <!-- /main -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const contents = document.querySelector("#TOC");
+  if (!contents) return;
+
+  const menu = document.createElement("details");
+  menu.className = "mobile-contents";
+  const summary = document.createElement("summary");
+  summary.textContent = contents.querySelector("h2").textContent;
+  const navigation = document.createElement("nav");
+  navigation.setAttribute("aria-label", summary.textContent);
+
+  for (const section of contents.querySelectorAll("a[data-scroll-target]")) {
+    const link = document.createElement("a");
+    link.href = section.getAttribute("href");
+    link.textContent = section.textContent;
+    link.addEventListener("click", () => { menu.open = false; });
+    navigation.append(link);
+  }
+  menu.append(summary, navigation);
+  document.querySelector("main").prepend(menu);
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -660,6 +681,38 @@ background: #1e2d3d;
 </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"none","descPosition":"bottom","loop":false,"openEffect":"none","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
