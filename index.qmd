@@ -16,7 +16,7 @@ I am an Assistant Professor in the [Department of Mathematical Sciences](https:/
 :::
 
 ::: {.profile-research .quarto-include-in-search-index}
-My research spans **nonlinear dynamics**, **stochastic analysis**, and **mathematical modelling**, with applications to ecology, developmental biology, and epidemiology. I am particularly interested in spatial models of vegetation dynamics, alternative stable states and regime shifts in ecological systems.
+My research in **Mathematical Biology** spans nonlinear dynamics, stochastic analysis, and mathematical modelling, with applications to ecology, developmental biology, and epidemiology. I am particularly interested in [spatial models of vegetation dynamics](research.qmd#mathematical-ecology), alternative stable states, and regime shifts in ecological systems.
 :::
 
 ::: {.profile-links .quarto-include-in-search-index}
@@ -25,6 +25,7 @@ My research spans **nonlinear dynamics**, **stochastic analysis**, and **mathema
 [Google Scholar](https://scholar.google.com/citations?user=MySHM30AAAAJ&hl=en)
 [ORCID](https://orcid.org/0000-0002-4509-7294)
 [Durham Profile](https://www.durham.ac.uk/staff/denis-d-patterson/)
+[LinkedIn](https://www.linkedin.com/in/denispatterson2/)
 :::
 
 ::::: {.profile-lower}
@@ -36,7 +37,7 @@ Before joining Durham, I was a postdoctoral researcher at Brandeis University wi
 ::: {.profile-news}
 ## News
 
-- I am co-organising [Mathematical Approaches to Spatial Biology](https://sites.google.com/view/durham-spatial-biology/), a workshop at Durham University, 8–11 September 2026.
+- I co-organised [Mathematical Approaches to Spatial Biology](https://sites.google.com/view/durham-spatial-biology/) at Durham University, 8–11 September 2026.
 - I am a member of [STOCHASTICA](https://www.cost.eu/actions/CA24104/) (COST Action CA24104), a European network on stochastic differential equations: computation, inference, and applications.
 
 I am always happy to hear from prospective PhD students and postdoctoral researchers interested in working with me — please [get in touch](mailto:denis.d.patterson@durham.ac.uk) or see the [Projects & Students](people.qmd) page for more information.
