@@ -189,6 +189,13 @@
     "text": "Functional Differential Equations\nMy doctoral research studied the qualitative behaviour of Volterra integral and functional differential equations, including the growth and blow-up of solutions in superlinear systems, large fluctuations in stochastic systems, and convergence rates to equilibrium.\nMathematical methods: Volterra integral and integro-differential equations, functional differential equations, Itô stochastic calculus, regular and slow variation, and sharp asymptotic analysis.\nKey results:\n\nSharp characterisation of growth rates and finite-time blow-up in superlinear Volterra systems (SIAM J. Math. Anal., 2018; DCDS, 2018)\nPrecise almost-sure asymptotic bounds on solutions of nonlinear stochastic functional differential equations (Appl. Math. Comput., 2021)\nClassification of convergence rates to equilibrium in perturbed ODEs with regularly varying nonlinearity (Electron. J. Qual. Theory Differ. Equ., 2016)\n\n\n\n\n\n\n\n\nSimulations illustrating the sharpness of almost sure asymptotic bounds on solutions for nonlinear stochastic FDEs developed in the works below (see Appleby and Patterson, AMC (2021) for details)."
   },
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Denis Patterson",
+    "section": "",
+    "text": "I am an Assistant Professor in the Department of Mathematical Sciences at Durham University.\nMy research spans nonlinear dynamics, stochastic analysis, and mathematical modelling, with applications to ecology, developmental biology, and epidemiology. I am particularly interested in spatial models of vegetation dynamics, alternative stable states and regime shifts in ecological systems.\nEmail  CV Google Scholar ORCID Durham Profile\nBefore joining Durham, I was a postdoctoral researcher at Brandeis University with Prof. Jonathan Touboul and subsequently at Princeton University in the group of Prof. Simon Levin. I completed my PhD in Applied Mathematics at Dublin City University under the supervision of Prof. John Appleby."
+  },
+  {
     "objectID": "index.html#news",
     "href": "index.html#news",
     "title": "Denis Patterson",

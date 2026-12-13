@@ -3,6 +3,7 @@ project:
   output-dir: docs
   resources:
     - assets/cv.pdf
+    - assets/profile.jpg
     - assets/profile-192.jpg
     - assets/profile-680.jpg
 
